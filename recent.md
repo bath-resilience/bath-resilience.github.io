@@ -24,7 +24,7 @@ classes: wide
 | 10 December 2026 | [Where's the Maths?](/events/wheres-the-maths.html) | SAMBa |
 | 14 December 2026 | [Quantitative Methods for Infrastructure Resilience: Bridging Mathematics and Civil Engineering](/events/extreme-rainfall-flooding.html) | Thomas Kjeldsen / Gerrit Meijer (Civil Engineering) and Phil Trinh / Christian Rohrbeck (Mathematical Sciences) |
 | 7 January 2027 | [Climate Change, Fungal Thermotolerance, and Emerging Infectious Disease](/events/fungal-tolerance.html) | Ed Feil (Life Sciences) and Ruth Bowness (Mathematical Sciences) |
-| 26-28 January 2027 | [SAMBa Integrative Think Tank with UKCEH, Xaar, and BANES](/events/janaury_itt.html) | Susie Douglas (SAMBa) |
+| 26-28 January 2027 | [SAMBa Integrative Think Tank with UKCEH, Xaar, and BANES](/events/january_itt.html) | Susie Douglas (SAMBa) |
 
 
 ## Schedule of seminars and ongoing events
