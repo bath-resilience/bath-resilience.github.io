@@ -25,7 +25,7 @@ The <a href="https://www.ceh.ac.uk/"> UKCEH </a> is a world-leading independent 
 
 ### Xaar
 
-<a hred="https://www.xaar.com/">Xaar</a> is the world’s leading independent manufacturer of piezo-based drop-on-demand inkjet technologies. Challenges are in the areas of:
+<a href="https://www.xaar.com/">Xaar</a> is the world’s leading independent manufacturer of piezo-based drop-on-demand inkjet technologies. Challenges are in the areas of:
 
 * What is the impact of different print strategies on the final print quality (e.g. effect of different droplet sizes, different print density, different substate absorbency, etc), and can they be optimised to minimise cost but maximise print quality?
 
