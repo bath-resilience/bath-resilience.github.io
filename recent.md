@@ -11,7 +11,7 @@ classes: wide
 
 ## Schedule of workshops
 
-| Date | Event | Organisers |
+| Date | Event | Organiser(s) |
 |---|---|---|
 | 17 September 2026 | [Power of 3](https://imibath.ac.uk/2026/06/02/power-of-3/) | IMI |
 | 15 October 2026 | [Utopian thinking workshop](/events/utopian-thinking-workshop.html) | IMI/SAMBa |
@@ -24,6 +24,8 @@ classes: wide
 | 10 December 2026 | [Where's the Maths?](/events/wheres-the-maths.html) | SAMBa |
 | 14 December 2026 | [Quantitative Methods for Infrastructure Resilience: Bridging Mathematics and Civil Engineering](/events/extreme-rainfall-flooding.html) | Thomas Kjeldsen / Gerrit Meijer (Civil Engineering) and Phil Trinh / Christian Rohrbeck (Mathematical Sciences) |
 | 7 January 2027 | [Climate Change, Fungal Thermotolerance, and Emerging Infectious Disease](/events/fungal-tolerance.html) | Ed Feil (Life Sciences) and Ruth Bowness (Mathematical Sciences) |
+| 26-28 January 2027 | SAMBa Integrative Think Tank with UKCEH, Xaar, and BANES | Susie Douglas (SAMBa) |
+
 
 ## Schedule of seminars and ongoing events
 
