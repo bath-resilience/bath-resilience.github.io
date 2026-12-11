@@ -39,11 +39,11 @@ The <a href="https://www.ceh.ac.uk/"> UKCEH </a> is a world-leading independent 
 
 * How can local authorities anticipate future demand for specialist educational provision and ensure sufficient capacity to meet the needs of children with Education, Health and Care Plans (EHCPs) in 2032 and beyond? Existing approaches are limited by short and incomplete local time series that, by themselves, are insufficient to generate reliable forecasts to inform provision planning.
 
-If you are interested in finding out more about the ITT, and how you could get involved please email <hrefsamba@bath.ac.uk 
+If you are interested in finding out more about the ITT, and how you could get involved please email <a href="mailto:samba@bath.ac.uk">samba@bath.ac.uk</a>.
 
 ## Organisers and contact
 
-Susie Douglas, <a href="mailto:cr777@bath.ac.uk">samba@bath.ac.uk</a>
+Susie Douglas, <a href="mailto:samba@bath.ac.uk">samba@bath.ac.uk</a>
 
 ## External event page
 [https://samba.ac.uk/working-with-samba/integrative-think-tanks-itts/](https://samba.ac.uk/working-with-samba/integrative-think-tanks-itts/)
